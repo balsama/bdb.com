@@ -30,4 +30,8 @@ optionally store the values in environment variables. The names of the environme
 
 Files in the `./keys` directory are automatically excluded from Git.
 
+Production also needs a `HASH_SALT` environment variable, which Drupal uses to secure one-time login links and form tokens.
+Use a long random value, e.g. from `openssl rand -base64 55 | tr -d '\n'`. Local sites don't need one.
+Unlike the secrets above, `HASH_SALT` is read directly by `settings.php`, so it doesn't use a file in `./keys`.
+
 ![Big Day Boston](web/themes/icons/logo-circle.png)

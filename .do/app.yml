@@ -35,6 +35,9 @@ services:
       - key: DB_DATABASE
         scope: RUN_AND_BUILD_TIME
         value: tempzero
+      - key: HASH_SALT
+        scope: RUN_TIME
+        type: SECRET
       - key: SMTP_PASSWORD
         scope: RUN_AND_BUILD_TIME
         type: SECRET
@@ -97,6 +100,9 @@ jobs:
       - key: DB_DATABASE
         scope: RUN_AND_BUILD_TIME
         value: tempzero
+      - key: HASH_SALT
+        scope: RUN_TIME
+        type: SECRET
       - key: SMTP_PASSWORD
         scope: RUN_AND_BUILD_TIME
         type: SECRET
