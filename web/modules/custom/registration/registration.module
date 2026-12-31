@@ -1,7 +1,6 @@
 <?php
 
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\Render\Element;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\event\Entity\Event;
 use Drupal\node\Entity\Node;
@@ -80,24 +79,6 @@ function registration_user_edit_form_submit($form, &$form_state) {
     $message = 'The changes to your profile have been saved.';
     \Drupal::messenger()->deleteAll();
     \Drupal::messenger()->addStatus($message);
-}
-
-/**
- * Prepares variables for registration templates.
- *
- * Default template: registration.html.twig.
- *
- * @param array $variables
- *   An associative array containing:
- *   - elements: An associative array containing the registration information and any
- *     fields attached to the entity.
- *   - attributes: HTML attributes for the containing element.
- */
-function template_preprocess_registration(array &$variables) {
-    $variables['view_mode'] = $variables['elements']['#view_mode'];
-    foreach (Element::children($variables['elements']) as $key) {
-        $variables['content'][$key] = $variables['elements'][$key];
-    }
 }
 
 function registration_preprocess_page__403(&$variables) {
