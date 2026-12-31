@@ -13,6 +13,7 @@ class UniqueEventConstraintValidator extends ConstraintValidator
         'Big Day Boston 2023',
         'Big Day Boston 2024',
         'Big Day Boston 2025',
+        'Big Day Boston 2026',
     ];
 
     /**

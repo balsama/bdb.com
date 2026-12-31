@@ -52,7 +52,7 @@ switch ($action) {
         }
 
         $events = [];
-        foreach (['open' => 'Smoke Test Event', 'closed' => 'Big Day Boston 2025'] as $key => $label) {
+        foreach (['open' => 'Smoke Test Event', 'closed' => 'Big Day Boston 2026'] as $key => $label) {
             $storage = \Drupal::entityTypeManager()->getStorage('event');
             $event = current($storage->loadByProperties(['label' => $label]))
                 ?: Event::create(['label' => $label, 'event_date' => '2030-05-04']);
