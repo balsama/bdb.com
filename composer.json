@@ -113,6 +113,7 @@
             "./vendor/bin/drush cache:rebuild",
             "./vendor/bin/drush cron"
         ],
+        "smoke": "bash ./scripts/smoke/run-local.sh",
         "set-secrets": "php ./scripts/create-keys-files.php",
         "post-install-cmd": "composer run-script set-secrets"
     }
