@@ -6,7 +6,7 @@ dependencies:
     - field.storage.event.field_event_description
   module:
     - event
-    - text
+    - text_with_summary
 id: event.event.field_event_description
 field_name: field_event_description
 entity_type: event
@@ -20,4 +20,5 @@ default_value_callback: ''
 settings:
   display_summary: true
   required_summary: false
+  allowed_formats: {  }
 field_type: text_with_summary
