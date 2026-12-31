@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e2e5625f38f3fd47b5d09d95f35eaf3f",
+    "content-hash": "d7437acd857865e63ec5c3922896c45a",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -8601,11 +8601,11 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.4.0"
+        "php": "~8.5.0"
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.4.15"
+        "php": "8.5.14"
     },
     "plugin-api-version": "2.6.0"
 }
