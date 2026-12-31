@@ -249,7 +249,9 @@ $databases = [];
  *   $settings['hash_salt'] = file_get_contents('/home/example/salt.txt');
  * @endcode
  */
-$settings['hash_salt'] = 'bJGbYmn_lsg5iqTFRol0B_HQJXfABBsZTr_lbK9DIb1kuc9dIzg6OwO6bg6LfClOxfcpzr_UnQ';
+// Production reads this from the environment. If it's missing there, leave it
+// empty so that Drupal stops with an error instead of using a public value.
+$settings['hash_salt'] = getenv('HASH_SALT') ?: (getenv('DB_HOST') ? '' : 'local-development-only');
 
 /**
  * Deployment identifier.
