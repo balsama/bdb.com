@@ -871,6 +871,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: true
           group_info:
             label: 'Event (field_event)'
@@ -953,6 +955,8 @@ display:
             min_placeholder: 'CCYY-MM-DD HH:MM:SS'
             max_placeholder: 'CCYY-MM-DD HH:MM:SS'
             placeholder: 'CCYY-MM-DD HH:MM:SS'
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

@@ -4,13 +4,13 @@ status: true
 dependencies:
   module:
     - event
-    - text
+    - text_with_summary
 id: event.field_event_description
 field_name: field_event_description
 entity_type: event
 type: text_with_summary
 settings: {  }
-module: text
+module: text_with_summary
 locked: false
 cardinality: 1
 translatable: true

@@ -7,7 +7,7 @@ dependencies:
   module:
     - datetime
     - event
-    - text
+    - text_with_summary
 id: event.event.default
 targetEntityType: event
 bundle: event
@@ -36,5 +36,15 @@ content:
     settings:
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap_index_now:
+    weight: 130
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }
