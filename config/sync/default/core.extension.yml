@@ -49,6 +49,8 @@ module:
   registration: 0
   s3fs: 0
   search: 0
+  search_help: 0
+  search_node: 0
   simple_sitemap: 0
   simple_sitemap_engines: 0
   smtp: 0

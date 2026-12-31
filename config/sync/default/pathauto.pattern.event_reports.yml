@@ -2,6 +2,8 @@ uuid: aca29a8f-fb05-41f8-9c25-bb196bcbec7b
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.event_report
   module:
     - node
 id: event_reports
@@ -12,7 +14,6 @@ selection_criteria:
   976ffce6-6490-4e42-9dd2-8a4796aa5d05:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 976ffce6-6490-4e42-9dd2-8a4796aa5d05
     context_mapping:
       node: node
     bundles:
