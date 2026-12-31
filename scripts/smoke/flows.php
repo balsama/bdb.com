@@ -79,6 +79,10 @@ $expect('Wrong password is rejected', $visitor, 'Unrecognized username or passwo
 $visitor->get('/user/login')->submit('user-login-form', ['name' => $email, 'pass' => $password]);
 $expect('Log in with email address', $visitor, $name);
 $expect('Member cannot open admin pages', $visitor->get('/admin/people'), 'ready to register');
+foreach (['first', 'cached'] as $visit) {
+    $page = (new Browser($base))->get('/admin/people/details');
+    $expect("Visitor is sent to the sign-up page ($visit)", $page, 'you must:');
+}
 
 echo "\nEvent registration\n";
 $visitor->get('/register')->submit('registration-add-form', ['field_event' => $open]);
