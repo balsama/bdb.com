@@ -25,7 +25,7 @@
         "drupal/mail_login": "^4",
         "drupal/metatag": "^2",
         "drupal/pathauto": "^1.11",
-        "drupal/readonly_field_widget": "^1.5",
+        "drupal/readonly_field_widget": "^2",
         "drupal/recaptcha": "^3.1",
         "drupal/recaptcha_v3": "^2",
         "drupal/redirect": "^1.8",
