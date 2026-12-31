@@ -46,6 +46,9 @@ jobs:
     - name: Install from config
       run: composer run-script quickstart
 
+    - name: Smoke test
+      run: composer run-script smoke
+
     # Disabled: the fixture is a Drupal 9 database, and Drupal 11 can only update
     # from 10.3 or later. Re-enable once the fixture is replaced with a fresh
     # sanitized snapshot of production.
