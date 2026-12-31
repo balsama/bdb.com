@@ -13,12 +13,13 @@ class UniqueEventConstraintValidator extends ConstraintValidator
         'Big Day Boston 2023',
         'Big Day Boston 2024',
         'Big Day Boston 2025',
+        'Big Day Boston 2026',
     ];
 
     /**
      * @inheritDoc
      */
-    public function validate(mixed $value, Constraint $constraint)
+    public function validate(mixed $value, Constraint $constraint): void
     {
         if ($_POST['field_event'] === '_none') {
             // Handled by other validators.

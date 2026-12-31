@@ -14,6 +14,7 @@ function event_theme() {
   return [
     'event' => [
       'render element' => 'elements',
+      'initial preprocess' => 'template_preprocess_event',
     ],
   ];
 }

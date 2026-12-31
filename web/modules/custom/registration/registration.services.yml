@@ -1,0 +1,5 @@
+services:
+  registration.access_denied_subscriber:
+    class: Drupal\registration\EventSubscriber\AccessDeniedSubscriber
+    tags:
+      - { name: event_subscriber }

@@ -15,7 +15,7 @@ class UniqueRegistrationConstraintValidator extends ConstraintValidator
     /**
      * @inheritDoc
      */
-    public function validate(mixed $value, Constraint $constraint)
+    public function validate(mixed $value, Constraint $constraint): void
     {
         if ($_POST['field_registration'] === '_none') {
             // Handled by other validators.

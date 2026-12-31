@@ -43,11 +43,10 @@ $expected = [
     '/rss.xml' => [200, ''],
     '/robots.txt' => [200, ''],
     '/search/node?keys=boston' => [200, 'Search results'],
-    // Visitors are meant to be sent to the sign-up page, but once Drupal has
-    // cached the response they get a plain "Access denied" instead.
-    '/admin' => [[200, 403], 'you must:|not authorized'],
-    '/node/add/event_report' => [[200, 403], 'you must:|not authorized'],
-    '/admin/people' => [[200, 403], 'you must:|not authorized'],
+    // Visitors are sent to the sign-up page instead of seeing "Access denied".
+    '/admin' => [200, 'you must:'],
+    '/node/add/event_report' => [200, 'you must:'],
+    '/admin/people' => [200, 'you must:'],
     '/smoke-test-missing-page' => [404, 'Page not found'],
 ];
 
